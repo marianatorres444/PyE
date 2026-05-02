@@ -1,0 +1,8 @@
+Alumno: 787585
+Promedio: 87.7
+Estado: NORMAL
+--------------------
+Alumno: 685658989
+Promedio: 7.0
+Estado: RIESGO ACADEMICO
+--------------------
